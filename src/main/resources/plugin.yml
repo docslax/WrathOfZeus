@@ -1,0 +1,21 @@
+name: WrathOfZeus
+main: com.wrathofzeus.WrathOfZeusPlugin
+version: 1.4
+api-version: "1.21"
+author: docslax
+description: Adds Zeus-style taunts, lightning, and smiting powers.
+
+commands:
+  zeus:
+    description: Zeus administrative and smiting commands.
+    usage: |
+      /zeus reload - Reload configuration
+      /zeus smite <player> - Strike a player with lightning
+      /zeus say <message> - Broadcast as Zeus
+      /zeus test - Test Zeus lightning on yourself
+    permission: wrathofzeus.use
+
+permissions:
+  wrathofzeus.use:
+    description: Allows use of /zeus commands.
+    default: op

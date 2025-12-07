@@ -1,0 +1,115 @@
+# Zeus Plugin Configuration
+
+# Time between random taunts (seconds)
+taunt_interval_min: 300
+taunt_interval_max: 1800
+
+# Lightning strike distance from player
+lightning_distance: 2
+
+# Volume of thunder sound (1–20)
+thunder_volume: 15
+
+# Enable responses to events such as join, portal, death, sleep
+event_reactions:
+  join: true
+  quit: true
+  death: true
+  bed: true
+  portal: false
+  respawn: true
+  weather: false
+
+# Include Gen Alpha taunts (bro, no cap, mid, etc)
+enable_alpha_taunts: true
+
+# Custom taunts Zeus will choose from
+taunts:
+  - "Mortals… your fate crackles like thunder."
+  - "My storm hungers for mischief."
+  - "A lightning bolt has chosen its victim..."
+  - "I see your trembling souls from the clouds above."
+  - "Do you truly challenge the sky itself?"
+  - "My storm hungers for drama."
+  - "Your bravery is noted… and mocked."
+  - "Even the Titans laugh at your efforts."
+  - "My storms grow restless…"
+  - "Mortals amuse me… continue"
+
+alpha_taunts:
+  - "Bro, you’re actually mid. 💀"
+  - "Be honest mortal… that play was NOT your riz."
+  - "No cap, you’re about to get smote frfr."
+  - "I’m him. You’re not. ⚡"
+  - "Bro thinks he's safe 😭⚡"
+  - "This storm goes CRAZY, can’t lie."
+  - "Nah fam, Zeus built different."
+  - "Touching grass won’t save you now."
+  - "Skill issue detected. Executing smite.exe..."
+  - "Be so for real right now."
+  - "Cooked. Absolutely cooked."
+  - "You thought you ate? I’ll take that plate."
+
+# Messages for events (you can edit anything here)
+messages:
+  nether: "%player% ventures into the Nether… bold, or simply foolish?"
+  end: "%player% descends into the void. I shall observe."
+  weather_rain_start: "The skies darken… my storm begins."
+  weather_rain_stop: "The storm fades… for now."
+  weather_thunder_start: "Thunder awakens at my command!"
+  weather_thunder_stop: "The heavens grow quiet… temporarily."
+  death_messages:
+    - "%player% has fallen… again. Mortals are so fragile."
+    - "Pathetic. Even my *gentle breeze* would’ve felled %player%."
+    - "%player% meets their doom. Expected."
+    - "Your suffering entertains me, %player%."
+    - "A tragic end… but honestly? I’ve seen chickens fight harder."
+    - "%player% perished. Olympus yawns."
+    - "Even the Titans mock your demise, %player%."
+    - "Death embraces %player%. I barely lifted a finger."
+    - "%player%… you fought valiantly. Just kidding — no, you didn’t."
+    - "Another one falls beneath my storm. Weakness displeases me."
+  bed_messages:
+    - "%player% retreats to their bed like a frightened child."
+    - "Rest well, %player%… the storms will be harsher tomorrow."
+    - "%player% seeks comfort beneath a blanket. Mortals amuse me."
+    - "Sleep, %player%… though it won’t help your skills."
+    - "%player% has chosen slumber over glory. Typical."
+    - "To bed you go, %player%. Even my lightning needs a break."
+    - "%player% hides from my wrath in their bedsheets."
+    - "The mighty %player%… felled by the need for a nap."
+    - "%player% dreams of greatness. They'll still wake up mid."
+    - "Run to your bed, %player%. The storm waits."
+  respawn_messages:
+    - "%player% rises again… let us see how long they last."
+    - "Welcome back to life, %player%. Try not to waste it."
+    - "%player% returns… death couldn’t stand them either."
+    - "A second chance, %player%. Don't squander this one."
+    - "Returned from the void? Impressive… for a mortal."
+    - "%player% respawns, still unworthy of Olympus."
+    - "Back again, %player%? Persistence is almost admirable."
+    - "%player% stands once more. My storms remain unimpressed."
+    - "The respawn gods pity you, %player%."
+    - "Another resurrection for %player%. Do try to last longer."
+  join_messages:
+    - "Thunder rolls as %player% arrives… destiny trembles."
+    - "%player% steps into my domain. Let the chaos resume."
+    - "A new mortal approaches the storm… welcome, %player%."
+    - "%player% has joined—Zeus raises an eyebrow."
+    - "The skies flare as %player% enters the realm."
+    - "%player% challenges Olympus by appearing… bold."
+    - "A rumble echoes… %player% has arrived in my world."
+    - "Brace yourselves… %player% has descended from the clouds."
+    - "%player% materializes. Let the mortals witness greatness."
+    - "Zeus acknowledges %player%’s arrival… don’t disappoint me."
+  quit_messages:
+    - "%player% has fled the realm. Zeus expected nothing less."
+    - "Cowardice overwhelms %player% as they disconnect in shame."
+    - "%player% runs from the storm. Pathetic mortal."
+    - "Zeus laughs as %player% abandons the battlefield."
+    - "%player% retreats—smote by fear before lightning could even land."
+    - "Another mortal breaks under pressure. Farewell, quitter %player%."
+    - "%player% vanished. Truly a skill issue of legendary proportions."
+    - "The storm grows stronger as weaklings like %player% depart."
+    - "Zeus marks %player%’s departure as an L of cosmic scale."
+    - "%player% logs off… proving once again that not everyone is built for Olympus."

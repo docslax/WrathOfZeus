@@ -1,0 +1,15 @@
+# Maven output
+/target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs & temp
+*.log
+*.tmp
+
+# OS crap
+.DS_Store
+Thumbs.db
+
